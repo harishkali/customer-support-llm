@@ -4,3 +4,4 @@
 # Editor-based HTTP Client requests
 /httpRequests/
 faiss_index.index
+vector_store/faiss_index.index
